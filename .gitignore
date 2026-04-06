@@ -40,3 +40,5 @@ build/
 
 .idea/
 *.iml
+
+src/main/resources/application-local.properties
